@@ -1,7 +1,10 @@
 # DukaanAI — Speak. Manage. Grow.
 
-**Team:** Operation Mole
-**Event:** Scaler × Wispr — Build for Bharat 2026 (Round 2)
+**Team:** Operation Mole  
+**Event:** Scaler × Wispr — Build for Bharat 2026 (Round 2)  
+**Live Demo:** [https://dukaanai-production.up.railway.app](https://dukaanai-production.up.railway.app)
+
+> 🚀 **Try the Live Application:** [dukaanai-production.up.railway.app](https://dukaanai-production.up.railway.app)
 
 A reliable, multilingual, voice-first business management platform designed for India's kirana shop owners, street vendors, and small retailers who prefer speaking naturally in **Tamil, Tanglish, Hindi, Hinglish, or English** over navigating English-heavy forms.
 
