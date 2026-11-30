@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DukaanAI — Pitch Deck (Team Operation Mole)</title>
+    <style>
+      @page { size: 1280px 720px; margin: 0; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+        background: #FFFDF5;
+        color: #202A24;
+      }
+      .slide {
+        width: 1280px;
+        height: 720px;
+        padding: 56px 68px;
+        background: #FFFDF5;
+        border-bottom: 1px solid #E5EAE4;
+        page-break-after: always;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+      }
+      .slide-cover {
+        background: linear-gradient(135deg, #FFFDF5 0%, #EAF6EE 100%);
+      }
+      .tag {
+        display: inline-block;
+        padding: 8px 16px;
+        border-radius: 999px;
+        background: #EAF6EE;
+        color: #125C39;
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: 0.04em;
+      }
+      .tag-orange {
+        background: #FFF1DF;
+        color: #8A5311;
+      }
+      h1 { font-size: 62px; margin: 16px 0 8px; letter-spacing: -0.03em; color: #125C39; }
+      h2 { font-size: 40px; margin: 10px 0 18px; letter-spacing: -0.02em; color: #202A24; }
+      p.lead { font-size: 24px; color: #68746C; margin: 0; line-height: 1.45; max-width: 920px; }
+      .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+      .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+      .card {
+        background: #FFFFFF;
+        border: 1px solid #E5EAE4;
+        border-radius: 20px;
+        padding: 26px;
+        box-shadow: 0 6px 20px rgba(18, 92, 57, 0.06);
+      }
+      .card-green { background: #EAF6EE; border-color: #C7E4D1; }
+      .card-orange { background: #FFF1DF; border-color: #F6D5A9; }
+      .card h3 { margin: 0 0 10px; font-size: 22px; color: #125C39; }
+      .card p, .card li { font-size: 18px; color: #202A24; line-height: 1.5; margin: 6px 0; }
+      .metric-big { font-size: 46px; font-weight: 800; color: #16834A; margin-bottom: 6px; }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        color: #68746C;
+        border-top: 1px solid #E5EAE4;
+        padding-top: 14px;
+      }
+      .quote-box {
+        background: #FFFFFF;
+        border-left: 6px solid #16834A;
+        padding: 22px 28px;
+        border-radius: 14px;
+        font-size: 24px;
+        font-weight: 600;
+        box-shadow: 0 4px 16px rgba(18, 92, 57, 0.06);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Slide 1: Product Identity -->
+    <section class="slide slide-cover">
+      <div><span class="tag">SCALER × WISPR • BUILD FOR BHARAT 2026 • ROUND 2</span></div>
+      <div>
+        <div style="display:flex;align-items:center;gap:18px;">
+          <div style="width:76px;height:76px;border-radius:20px;background:#16834A;color:#fff;display:grid;place-items:center;font-size:40px;font-weight:800;">D</div>
+          <div>
+            <h1 style="margin:0;">DUKAANAI</h1>
+            <div style="font-size:26px;font-weight:700;color:#16834A;">Speak. Manage. Grow.</div>
+          </div>
+        </div>
+        <p class="lead" style="margin-top:28px;">A reliable, multilingual, voice-first shop management assistant empowering India's kirana owners and street vendors to run sales, credit, and inventory by speaking naturally.</p>
+      </div>
+      <div class="footer">
+        <span>Team Operation Mole</span>
+        <span>Slide 1 / 10</span>
+      </div>
+    </section>
+
+    <!-- Slide 2: Problem -->
+    <section class="slide">
+      <div>
+        <span class="tag tag-orange">02 • THE PROBLEM</span>
+        <h2>Paper Notebooks Fail at Scale, Yet Software Forces Typing in English</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Busy Hands at Counter</h3>
+          <p>Kirana shopkeepers weigh rice, hand over oil packets, and handle cash simultaneously. Stopping to tap menus slows service.</p>
+        </div>
+        <div class="card">
+          <h3>Language Barrier</h3>
+          <p>Real shops operate in Tamil, Tanglish, Hindi, and Hinglish — not English dropdown forms or rigid SKU barcodes.</p>
+        </div>
+        <div class="card">
+          <h3>Silent Revenue Leakage</h3>
+          <p>Unrecorded Udhar credit, forgotten partial payments, and unexpected stockouts erode thin daily margins.</p>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 2 / 10</span></div>
+    </section>
+
+    <!-- Slide 3: Target Users -->
+    <section class="slide">
+      <div>
+        <span class="tag">03 • TARGET USERS</span>
+        <h2>Designed First for Bharat's Everyday Micro-Retailers</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card card-green">
+          <h3>Kirana Store Owners</h3>
+          <p>Managing 50–500 everyday staples, local brand nicknames, and neighborhood monthly Udhar accounts.</p>
+        </div>
+        <div class="card">
+          <h3>Street &amp; Cart Vendors</h3>
+          <p>Single-handed mobile operators who need instant 3-second voice entries without sitting at a desk.</p>
+        </div>
+        <div class="card card-orange">
+          <h3>First-Time Digital Users</h3>
+          <p>Shopkeepers comfortable speaking naturally in regional languages, supported by high-contrast Warm Ivory UI.</p>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 3 / 10</span></div>
+    </section>
+
+    <!-- Slide 4: Existing Limitations -->
+    <section class="slide">
+      <div>
+        <span class="tag tag-orange">04 • WHY EXISTING TOOLS FALL SHORT</span>
+        <h2>A Microphone Bolted Onto a Form Dashboard Is Not Voice-First</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Traditional POS &amp; Khata Apps</h3>
+          <ul>
+            <li>Require typing product names, quantities, and customer rows manually.</li>
+            <li>Fail completely on code-mixed sentences like <em>“2 kg arisi, 100 mattum kuduthaar”</em>.</li>
+            <li>Lack conversational intelligence for instant follow-up questions.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Naive AI Wrappers</h3>
+          <ul>
+            <li>Let LLMs invent or miscalculate monetary totals and stock balances.</li>
+            <li>Silently create duplicate transactions or hallucinate unknown customers.</li>
+            <li>Provide no confirmation guardrail or reversible Undo ledger.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 4 / 10</span></div>
+    </section>
+
+    <!-- Slide 5: Proposed Solution -->
+    <section class="slide">
+      <div>
+        <span class="tag">05 • THE SOLUTION</span>
+        <h2>DukaanAI: Natural Speech In, Verified Ledger Out</h2>
+      </div>
+      <div class="quote-box">
+        “Ramesh ku 2 kg arisi, 1 oil packet, 300 rupees, 100 mattum kuduthaar.”
+      </div>
+      <div class="grid-3">
+        <div class="card card-green">
+          <h3>Multilingual Understanding</h3>
+          <p>Parses Tamil, Tanglish, Hindi, Hinglish, English, regional number words (<em>irunooru, do sau</em>), and shopkeeper-taught aliases.</p>
+        </div>
+        <div class="card">
+          <h3>Trust Engine Guardrails</h3>
+          <p>Validates math, flags unknown customers (<em>“New customer, Arjun. Add?”</em>), guards duplicates, and requires explicit Confirm.</p>
+        </div>
+        <div class="card card-orange">
+          <h3>Authoritative SQLite Core</h3>
+          <p>Calculates exact integer-paise totals, updates inventory &amp; Udhar atomically, and supports full auditable Undo.</p>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 5 / 10</span></div>
+    </section>
+
+    <!-- Slide 6: Voice-First Experience -->
+    <section class="slide">
+      <div>
+        <span class="tag">06 • VOICE-FIRST UX</span>
+        <h2>8-Step Modular Voice Pipeline Built for Counter Speed</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Steps 1–4: Capture &amp; Understand</h3>
+          <p><strong>1. Speak:</strong> Prominent central green microphone.</p>
+          <p><strong>2. Transcribe:</strong> Real-time Web Speech API + text fallback.</p>
+          <p><strong>3. Identify Language:</strong> Tamil, Tanglish, Hindi, Hinglish, English.</p>
+          <p><strong>4. Extract Intent:</strong> Structured JSON (Sale, Payment, Expense, Purchase, Query, Undo).</p>
+        </div>
+        <div class="card card-green">
+          <h3>Steps 5–8: Validate, Confirm &amp; Execute</h3>
+          <p><strong>5. Validate:</strong> Customer, product, arithmetic, confidence, duplicate checks.</p>
+          <p><strong>6. Confirm:</strong> Clear preview card + TTS <em>“Save this?”</em> + spoken Yes/No.</p>
+          <p><strong>7. Execute:</strong> Atomic SQLite transaction across sales, stock &amp; Udhar.</p>
+          <p><strong>8. Respond:</strong> Replies aloud in the user's latest language.</p>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 6 / 10</span></div>
+    </section>
+
+    <!-- Slide 7: Technical Architecture -->
+    <section class="slide">
+      <div>
+        <span class="tag">07 • TECHNICAL ARCHITECTURE</span>
+        <h2>Clean Full-Stack Architecture with Replaceable Speech &amp; AI Adapters</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Frontend (React + Vite + TS)</h3>
+          <p>Mobile-first Warm Ivory theme, 4-screen onboarding, Web Speech + TTS adapters, and 9 connected modules.</p>
+        </div>
+        <div class="card">
+          <h3>Backend (Node.js + Express)</h3>
+          <p>Independent services: Language Detector, Hybrid NLU (optional Gemini 3.8 Flash + deterministic fallback), Validator, Business Logic.</p>
+        </div>
+        <div class="card card-green">
+          <h3>Persistence (SQLite → Postgres)</h3>
+          <p>14 relational tables in SQLite with ACID transactions, idempotency keys, audit log, and PostgreSQL migration schema ready.</p>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 7 / 10</span></div>
+    </section>
+
+    <!-- Slide 8: Product Differentiation -->
+    <section class="slide">
+      <div>
+        <span class="tag tag-orange">08 • SIGNATURE DIFFERENTIATION</span>
+        <h2>Conversational Shop Intelligence &amp; Custom Alias Learning</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card card-green">
+          <h3>Multi-Turn Shop Intelligence</h3>
+          <p><strong>Owner:</strong> “Innikki sales evlo?” → <em>Calculated from SQLite</em></p>
+          <p><strong>Owner:</strong> “Yesterday vida adhigama?” → <em>Live delta vs yesterday</em></p>
+          <p><strong>Owner:</strong> “Highest selling item enna?” → <em>Top item by revenue</em></p>
+        </div>
+        <div class="card">
+          <h3>Shopkeeper-Taught Vocabulary &amp; Reorder Estimates</h3>
+          <p>• Teach local terms like <em>samba → Rice</em> directly in Inventory.</p>
+          <p>• Movement-based Smart Reordering clearly labeled as operational estimates.</p>
+          <p>• One-tap or voice-triggered full Undo reversal.</p>
+        </div>
+      </div>
+      <div class="footer"><span>DukaanAI — Speak. Manage. Grow.</span><span>Slide 8 / 10</span></div>
+    </section>
+
+    <!-- Slide 9: Impact Metrics -->
+    <section class="slide">
+      <div>
+        <span class="tag">09 • 3-MONTH PILOT EVALUATION TARGETS</span>
+        <h2>Target Outcomes for Our Proposed 100-Shop Pilot</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="metric-big">≥ 80%</div>
+          <p>Target completion rate for supported voice transactions</p>
+        </div>
+        <div class="card">
+          <div class="metric-big">≥ 30%</div>
+          <p>Target reduction in transaction recording time vs paper/typing</p>
+        </div>
+        <div class="card">
+          <div class="metric-big">≥ 90%</div>
+          <p>Target post-confirmation accuracy without reversals</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:16px;">
+        <div class="card card-green"><p><strong>≥ 60%</strong> target weekly active shop retention after 30 days</p></div>
+        <div class="card card-orange"><p><strong>≥ 70%</strong> target shopkeepers reporting better credit &amp; low-stock visibility</p></div>
+      </div>
+      <div class="footer"><span>Targets for proposed 100-shop pilot (not claimed field results)</span><span>Slide 9 / 10</span></div>
+    </section>
+
+    <!-- Slide 10: Scalability & Future Vision -->
+    <section class="slide slide-cover">
+      <div>
+        <span class="tag">10 • SCALABILITY &amp; ROADMAP</span>
+        <h2>Every Small Shop Deserves an Assistant That Speaks Their Language</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Immediate Next Integrations</h3>
+          <ul>
+            <li>Connect Bhashini &amp; Sarvam AI ASR adapters for noisy market acoustics across 22 Indian languages.</li>
+            <li>Deploy multi-tenant PostgreSQL backend with cloud backup.</li>
+          </ul>
+        </div>
+        <div class="card card-green">
+          <h3>Ecosystem Growth</h3>
+          <ul>
+            <li>WhatsApp Udhar reminders &amp; UPI QR collection links.</li>
+            <li>Voice-driven supplier PO dispatch and festival stock alerts.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer">
+        <span><strong>DukaanAI — Speak. Manage. Grow.</strong> | Team Operation Mole</span>
+        <span>Slide 10 / 10</span>
+      </div>
+    </section>
+  </body>
+</html>

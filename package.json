@@ -1,0 +1,17 @@
+{
+  "name": "dukaanai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DukaanAI — Speak. Manage. Grow. Multilingual voice-first business management platform for India's small retailers.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "db:seed": "node database/seed.js",
+    "dev:backend": "node backend/src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "node scripts/dev.js",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/src/server.js",
+    "test": "node tests/run-tests.mjs"
+  }
+}
